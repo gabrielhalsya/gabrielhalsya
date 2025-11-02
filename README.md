@@ -3,5 +3,4 @@
 
  - Reach me **gabrielhalsya@gmail.com**  
  - Lets connected https://www.linkedin.com/in/gabrielhalsya/ or<br>
- - If you're rich https://paypal.me/gabrielhsd 
 
